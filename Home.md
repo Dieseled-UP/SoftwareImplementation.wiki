@@ -34,7 +34,7 @@ Your Java perspective should look like the following image don’t worry about p
 
 3. Cloning the Git Repository
 
-First find my public repository in GitHub just do a search for ‘SoftwareImplementation’ in the the searchbar.  You may be presented with a couple chose the one with the user name ‘Dieseled-UP’.  With in the repository you will see a button that reads ‘Clone or download’, click this then select the button to copy the URL to your clipboard.
+First find my public repository in GitHub just do a search for ‘SoftwareImplementation’ in the the searchbar.  You may be presented with a couple chose the one with the user name ‘Dieseled-UP’.  Within the repository you will see a button that reads ‘Clone or download’, click this then select the button to copy the URL to your clipboard.
 
 ![GitHub Clone](http://dieseledup.town.ie/wp-content/uploads/2016/10/git_three.png)
 
