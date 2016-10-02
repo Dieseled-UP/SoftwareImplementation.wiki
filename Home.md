@@ -1,4 +1,4 @@
-This wiki is for students that have not used Git or GitHub before.  This will be a very brief introduction as it is not a key part of your module.  If you have bother with or find it difficult to understand don’t worry or waste time on it as understanding the programming comes first. That said if you feel like you get to grips with it .  You will fist need to go to [GitHub](https://github.com/) and create an account, use your student email to access the free student development pack.
+This wiki is for students that have not used Git or GitHub before.  This will be a very brief introduction as it is not a key part of your module.  If you have bother with or find it difficult to understand don’t worry or waste time on it as understanding the programming comes first. That said if you feel like you can get to grips with it please continue, understanding Git and version control will look great on a CV.  You will fist need to go to [GitHub](https://github.com/) and create an account, use your student email to access the free student development pack.
 
 1. What is Git
 
