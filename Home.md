@@ -50,7 +50,7 @@ You will be presented with an option to ‘Clone URI’.  In the new pop-up ente
 
 ![Eclipse Window One](http://dieseledup.town.ie/wp-content/uploads/2016/10/git_five.png)
 ![Eclipse Window Two](http://dieseledup.town.ie/wp-content/uploads/2016/10/git_six.png)
-![Eclipse Window Three](http://dieseledup.town.ie/wp-content/uploads/2016/10/git_seven-1.png)
+![Eclipse Window Three](http://dieseledup.town.ie/wp-content/uploads/2016/10/git_seven.png)
 
 5. Updating the Project
 
