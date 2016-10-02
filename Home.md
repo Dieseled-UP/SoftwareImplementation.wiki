@@ -36,18 +36,27 @@ Your Java perspective should look like the following image don’t worry about p
 
 First find my public repository in GitHub just do a search for ‘SoftwareImplementation’ in the the searchbar.  You may be presented with a couple chose the one with the user name ‘Dieseled-UP’.  With in the repository you will see a button that reads ‘Clone or download’, click this then select the button to copy the URL to your clipboard.
 
-![GitHub Clone](https://drive.google.com/open?id=0B_lfRls8fOIrRkNyRUhXS0NsX3c)
+![GitHub Clone](http://dieseledup.town.ie/wp-content/uploads/2016/10/git_three.png)
 
-![GitHub Clipboard](https://drive.google.com/open?id=0B_lfRls8fOIrWVRCVEE4emVIQmc)
+![GitHub Clipboard](http://dieseledup.town.ie/wp-content/uploads/2016/10/git_four.png)
 
 4. Adding the Repository to Eclipse
 
 We will now pull down a clone of the SoftwareImplementation project on GitHub.  In your Git Repositories view select the ‘Clone a Git Repository and clone into this view’ this is shown in the image.
 
-![Eclipse Clone](https://drive.google.com/open?id=0B_lfRls8fOIrUzczbkd4QTAxNm8)
+![Eclipse Clone](http://dieseledup.town.ie/wp-content/uploads/2016/10/git_one.png)
 
 You will be presented with an option to ‘Clone URI’.  In the new pop-up if enter the URI you copied from GitHub into the URI field all other details should automatically enter.  In the the Authentication section at the bottom enter your user-name and password for your GitHub account. Select the checkbox to store your GitHub details. It may ask you to create a Superuser password do so to continue. Once this is complete click next and on the next section just click next again.  On the next window You will be asked to store the repo to a directory, make sure to browse to your workspace folder.  Then at the bottom in the Projects section select the ‘Import all existing Eclipse projects after clone finishes’, and then click ‘Finish’.
 
-![Eclipse Window One](https://drive.google.com/open?id=0B_lfRls8fOIrZlhfQVgzSk1JaTg)
-![Eclipse Window Two](https://drive.google.com/open?id=0B_lfRls8fOIrWFlJbHZFTWQ5bDA)
-![Eclipse Window Three](https://drive.google.com/open?id=0B_lfRls8fOIrdS15Y3R5VXlTRmc)
+![Eclipse Window One](http://dieseledup.town.ie/wp-content/uploads/2016/10/git_five.png)
+![Eclipse Window Two](http://dieseledup.town.ie/wp-content/uploads/2016/10/git_six.png)
+![Eclipse Window Three](http://dieseledup.town.ie/wp-content/uploads/2016/10/git_seven.png)
+
+5. Updating the Project
+
+Every time I add new examples to the code you will need to update your local repo this can be done quiet easily from Eclipse.
+* First find the project in the Git Repositories tab.
+* Right click on the project.
+* In the pop-up menu select 'Pull'
+
+![Eclipse Git Menu](http://dieseledup.town.ie/wp-content/uploads/2016/10/git_eight.png)
